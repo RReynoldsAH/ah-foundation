@@ -22,7 +22,7 @@
       "name": "Refuge of Hope",
       "mission": "Providing humanitarian relief, prayer, and encouragement to families throughout the Westmoreland region.",
       "featured": true,
-      "location": "Westmoreland, Jamaica",
+      "location": "Montego Bay, Jamaica",
       "website": "",
       "categories": [
         "humanitarian-relief",
@@ -35,7 +35,7 @@
       "partnership_summary": "International partner of the AH Foundation.",
       "logo": "/assets/img/uploads/partner-act.png",
       "name": "ACT: Association for Christian Thoughtfulness",
-      "mission": "Empowering community-based organizations to lead their own development by promoting safe health practices and helping communities understand and advocate for their rights and entitlements.",
+      "mission": "ACT works with vulnerable communities and individuals to improve health, well-being, and quality of life through capacity building, awareness programmes, dialogues on gender based violence, mental health support, child protection initiatives, and medical and entitlement camps.",
       "featured": false,
       "location": "India",
       "website": "https://actnowindia.org",
@@ -139,6 +139,22 @@
         "international-missions"
       ],
       "brief_overview": "Equips children, youth, and young adults with disabilities, and their families, to live as independently as possible."
+    },
+    {
+      "sample": false,
+      "partnership_summary": "The AH Foundation partners with We Go To Them to invest in Africa's youth. Field teams led by Wilfred Andabwa go into schools, universities, prisons, villages, and markets to train young people to carry faith, integrity, and hope to their peers, homes, and future workplaces.",
+      "logo": "",
+      "name": "We Go To Them Ministries Africa",
+      "mission": "Founded by Shad and Sheila Williams in 1977, We Go To Them takes the Gospel directly to where people are. Its field teams identify, train, and equip young people to reach their peers, and help them face drug and substance abuse, mental health struggles, broken relationships, crime and violence, and school dropout.",
+      "featured": false,
+      "location": "Africa",
+      "website": "https://www.wegotothem.com",
+      "categories": [
+        "faith-based-ministry",
+        "international-missions",
+        "youth-development"
+      ],
+      "brief_overview": "A ministry of nearly five decades that trains and equips young people across Africa to reach their peers with faith and hope."
     }
   ]
 }
